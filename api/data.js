@@ -7,7 +7,7 @@ export default async function handler(req, res) {
   if (req.method === 'GET') {
     try {
       const data = await readData();
-      if (!data) return send(res, 404, { error: 'No saved data yet.' });
+      if (!data) { res.statusCode = 204; res.setHeader('Cache-Control', 'no-store'); return res.end(); } // nothing saved yet: the page's built-in data is used
       res.setHeader('Cache-Control', 'public, s-maxage=15, stale-while-revalidate=60');
       res.statusCode = 200;
       res.setHeader('Content-Type', 'application/json; charset=utf-8');

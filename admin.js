@@ -41,7 +41,7 @@
   /* ---------- data ---------- */
   async function loadData() {
     let r = await api('/api/data', { cache: 'no-store' });
-    if (!r.ok) r = await api('/data/seed.json');
+    if (!r.ok || r.status === 204) r = await api('/data/seed.json');
     DATA = r.ok ? r.body : { settings: {}, updates: [] };
     DATA.updates = DATA.updates || [];
     render();

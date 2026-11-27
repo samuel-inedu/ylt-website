@@ -392,7 +392,7 @@
   async function loadLiveData() {
     try {
       const r = await fetch('/api/data', { cache: 'no-store' });
-      if (!r.ok) return;
+      if (!r.ok || r.status === 204) return;
       const j = await r.json();
       if (!j || !j.settings || !Array.isArray(j.updates)) return;
       DATA.settings = Object.assign({}, DATA.settings, j.settings);
