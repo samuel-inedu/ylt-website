@@ -1,0 +1,528 @@
+<div class="sprite" aria-hidden="true"><svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M6.4 19 5 17.6 14.6 8H8V6h10v10h-2V9.4z"/></symbol>
+  <symbol id="i-right" viewBox="0 0 24 24"><path d="m14 6 6 6-6 6-1.4-1.4 3.6-3.6H4v-2h12.2l-3.6-3.6z"/></symbol>
+  <symbol id="i-left" viewBox="0 0 24 24"><path d="M10 6 4 12l6 6 1.4-1.4L7.8 13H20v-2H7.8l3.6-3.6z"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="M6.4 19 5 17.6 10.6 12 5 6.4 6.4 5l5.6 5.6L17.6 5 19 6.4 13.4 12l5.6 5.6-1.4 1.4-5.6-5.6z"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><path d="M12 18C8.68629 18 6 15.3137 6 12C6 8.68629 8.68629 6 12 6C15.3137 6 18 8.68629 18 12C18 15.3137 15.3137 18 12 18ZM11 1H13V4H11V1ZM11 20H13V23H11V20ZM3.51472 4.92893L4.92893 3.51472L7.05025 5.63604L5.63604 7.05025L3.51472 4.92893ZM16.9497 18.364L18.364 16.9497L20.4853 19.0711L19.0711 20.4853L16.9497 18.364ZM19.0711 3.51472L20.4853 4.92893L18.364 7.05025L16.9497 5.63604L19.0711 3.51472ZM5.63604 16.9497L7.05025 18.364L4.92893 20.4853L3.51472 19.0711L5.63604 16.9497ZM23 11V13H20V11H23ZM4 11V13H1V11H4Z"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path d="M11.3807 2.01886C9.91573 3.38768 9 5.3369 9 7.49999C9 11.6421 12.3579 15 16.5 15C18.6631 15 20.6123 14.0843 21.9811 12.6193C21.6613 17.8537 17.3149 22 12 22C6.47715 22 2 17.5228 2 12C2 6.68514 6.14629 2.33869 11.3807 2.01886Z"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 4.5A2.5 2.5 0 0 1 6.5 2H20v16H6.5a.5.5 0 0 0 0 1H20v3H6.5A2.5 2.5 0 0 1 4 19.5z"/></symbol>
+  <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 10H20L11 23V14H4L13 1V10Z"/></symbol>
+  <symbol id="i-flag" viewBox="0 0 24 24"><path d="M5 2h2v20H5zM8 3h12l-3 4.5 3 4.5H8z"/></symbol>
+  <symbol id="i-trophy" viewBox="0 0 24 24"><path d="M13.0049 16.9409V19.0027H18.0049V21.0027H6.00488V19.0027H11.0049V16.9409C7.05857 16.4488 4.00488 13.0824 4.00488 9.00275V3.00275H20.0049V9.00275C20.0049 13.0824 16.9512 16.4488 13.0049 16.9409ZM1.00488 5.00275H3.00488V9.00275H1.00488V5.00275ZM21.0049 5.00275H23.0049V9.00275H21.0049V5.00275Z"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><path d="M12 10C14.2091 10 16 8.20914 16 6 16 3.79086 14.2091 2 12 2 9.79086 2 8 3.79086 8 6 8 8.20914 9.79086 10 12 10ZM5.5 13C6.88071 13 8 11.8807 8 10.5 8 9.11929 6.88071 8 5.5 8 4.11929 8 3 9.11929 3 10.5 3 11.8807 4.11929 13 5.5 13ZM21 10.5C21 11.8807 19.8807 13 18.5 13 17.1193 13 16 11.8807 16 10.5 16 9.11929 17.1193 8 18.5 8 19.8807 8 21 9.11929 21 10.5ZM12 11C14.7614 11 17 13.2386 17 16V22H7V16C7 13.2386 9.23858 11 12 11ZM5 15.9999C5 15.307 5.10067 14.6376 5.28818 14.0056L5.11864 14.0204C3.36503 14.2104 2 15.6958 2 17.4999V21.9999H5V15.9999ZM22 21.9999V17.4999C22 15.6378 20.5459 14.1153 18.7118 14.0056 18.8993 14.6376 19 15.307 19 15.9999V21.9999H22Z"/></symbol>
+  <symbol id="i-mic" viewBox="0 0 24 24"><path d="M11.9998 1C14.7612 1 16.9998 3.23858 16.9998 6V10C16.9998 12.7614 14.7612 15 11.9998 15C9.23833 15 6.99976 12.7614 6.99976 10V6C6.99976 3.23858 9.23833 1 11.9998 1ZM3.05469 11H5.07065C5.55588 14.3923 8.47329 17 11.9998 17C15.5262 17 18.4436 14.3923 18.9289 11H20.9448C20.4837 15.1716 17.1714 18.4839 12.9998 18.9451V23H10.9998V18.9451C6.82814 18.4839 3.51584 15.1716 3.05469 11Z"/></symbol>
+  <symbol id="i-cap" viewBox="0 0 24 24"><path d="M12 3 1 9l11 6 9-4.9V17h2V9zM5 13.2V17c0 1.7 3.1 4 7 4s7-2.3 7-4v-3.8L12 17z"/></symbol>
+  <symbol id="i-pen" viewBox="0 0 24 24"><path d="M3 17.2V21h3.8L17.8 9.9l-3.7-3.7zM20.7 7a1 1 0 0 0 0-1.4l-2.3-2.3a1 1 0 0 0-1.4 0l-1.8 1.8 3.7 3.7z"/></symbol>
+  <symbol id="i-home" viewBox="0 0 24 24"><path d="M20 20C20 20.5523 19.5523 21 19 21H5C4.44772 21 4 20.5523 4 20V11L1 11L11.3273 1.6115C11.7087 1.26475 12.2913 1.26475 12.6727 1.6115L23 11L20 11V20ZM11 13V19H13V13H11Z"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M11 5h2v6h6v2h-6v6h-2v-6H5v-2h6z"/></symbol>
+  <symbol id="i-gear" viewBox="0 0 24 24"><path d="M19.4 13a7.6 7.6 0 0 0 0-2l2.1-1.6-2-3.5-2.5 1a7.3 7.3 0 0 0-1.7-1L15 3h-4l-.4 2.8a7.3 7.3 0 0 0-1.7 1l-2.5-1-2 3.5L6.5 11a7.6 7.6 0 0 0 0 2l-2.1 1.6 2 3.5 2.5-1a7.3 7.3 0 0 0 1.7 1L11 21h4l.4-2.8a7.3 7.3 0 0 0 1.7-1l2.5 1 2-3.5zM13 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M16 3v2l-1 1v5l3 3v2h-5v6l-1 1-1-1v-6H6v-2l3-3V6L8 5V3z"/></symbol>
+  <symbol id="i-trash" viewBox="0 0 24 24"><path d="M9 3h6l1 1h4v2H4V4h4zM5 8h14l-1 13H6z"/></symbol>
+  <symbol id="i-grid" viewBox="0 0 24 24"><path d="M3 3h8v8H3zM13 3h8v8h-8zM3 13h8v8H3zM13 13h8v8h-8z"/></symbol>
+  <symbol id="i-gem" viewBox="0 0 24 24"><path d="M4.87759 3.00275H19.1319C19.4518 3.00275 19.7524 3.15583 19.9406 3.41457L23.7634 8.67097C23.9037 8.86385 23.8882 9.12895 23.7265 9.30419L12.3721 21.6047C12.1848 21.8076 11.8685 21.8203 11.6656 21.633C11.6558 21.6239 11.6464 21.6145 11.6373 21.6047L0.282992 9.30419C0.121226 9.12895 0.10575 8.86385 0.246026 8.67097L4.06886 3.41457C4.25704 3.15583 4.55766 3.00275 4.87759 3.00275Z"/></symbol>
+  <symbol id="i-route" viewBox="0 0 24 24"><path d="M4 15V8.5C4 6.01472 6.01472 4 8.5 4C10.9853 4 13 6.01472 13 8.5V15.5C13 16.8807 14.1193 18 15.5 18C16.8807 18 18 16.8807 18 15.5V8.82929C16.8348 8.41746 16 7.30622 16 6C16 4.34315 17.3431 3 19 3C20.6569 3 22 4.34315 22 6C22 7.30622 21.1652 8.41746 20 8.82929V15.5C20 17.9853 17.9853 20 15.5 20C13.0147 20 11 17.9853 11 15.5V8.5C11 7.11929 9.88071 6 8.5 6C7.11929 6 6 7.11929 6 8.5V15H9L5 20L1 15H4Z"/></symbol>
+  <symbol id="i-gallery" viewBox="0 0 24 24"><path d="M17.409 19C16.633 16.6012 15.1323 15.1147 13.1434 13.3979C15.0238 11.8971 17.4071 11 20 11V3H21.0082C21.556 3 22 3.44495 22 3.9934V20.0066C22 20.5552 21.5447 21 21.0082 21H2.9918C2.44405 21 2 20.5551 2 20.0066V3.9934C2 3.44476 2.45531 3 2.9918 3H6V1H8V5H4V12C9.22015 12 13.6618 14.4616 15.3127 19H17.409ZM18 1V5H10V3H16V1H18ZM16.5 10C15.6716 10 15 9.32843 15 8.5C15 7.67157 15.6716 7 16.5 7C17.3284 7 18 7.67157 18 8.5C18 9.32843 17.3284 10 16.5 10Z"/></symbol>
+  <symbol id="i-megaphone" viewBox="0 0 24 24"><path d="M21 10.063V4C21 3.44772 20.5523 3 20 3H19C17.0214 4.97864 13.3027 6.08728 11 6.61281V17.3872C13.3027 17.9127 17.0214 19.0214 19 21H20C20.5523 21 21 20.5523 21 20V13.937C21.8626 13.715 22.5 12.9319 22.5 12 22.5 11.0681 21.8626 10.285 21 10.063ZM5 7C3.89543 7 3 7.89543 3 9V15C3 16.1046 3.89543 17 5 17H6L7 22H9V7H5Z"/></symbol>
+  <symbol id="i-n-about" viewBox="0 0 24 24"><path d="M12 11C14.7614 11 17 13.2386 17 16V22H15V16C15 14.4023 13.7511 13.0963 12.1763 13.0051L12 13C10.4023 13 9.09634 14.2489 9.00509 15.8237L9 16V22H7V16C7 13.2386 9.23858 11 12 11ZM5.5 14C5.77885 14 6.05009 14.0326 6.3101 14.0942C6.14202 14.594 6.03873 15.122 6.00896 15.6693L6 16L6.0007 16.0856C5.88757 16.0456 5.76821 16.0187 5.64446 16.0069L5.5 16C4.7203 16 4.07955 16.5949 4.00687 17.3555L4 17.5V22H2V17.5C2 15.567 3.567 14 5.5 14ZM18.5 14C20.433 14 22 15.567 22 17.5V22H20V17.5C20 16.7203 19.4051 16.0796 18.6445 16.0069L18.5 16C18.3248 16 18.1566 16.03 18.0003 16.0852L18 16C18 15.3343 17.8916 14.694 17.6915 14.0956C17.9499 14.0326 18.2211 14 18.5 14ZM5.5 8C6.88071 8 8 9.11929 8 10.5C8 11.8807 6.88071 13 5.5 13C4.11929 13 3 11.8807 3 10.5C3 9.11929 4.11929 8 5.5 8ZM18.5 8C19.8807 8 21 9.11929 21 10.5C21 11.8807 19.8807 13 18.5 13C17.1193 13 16 11.8807 16 10.5C16 9.11929 17.1193 8 18.5 8ZM5.5 10C5.22386 10 5 10.2239 5 10.5C5 10.7761 5.22386 11 5.5 11C5.77614 11 6 10.7761 6 10.5C6 10.2239 5.77614 10 5.5 10ZM18.5 10C18.2239 10 18 10.2239 18 10.5C18 10.7761 18.2239 11 18.5 11C18.7761 11 19 10.7761 19 10.5C19 10.2239 18.7761 10 18.5 10ZM12 2C14.2091 2 16 3.79086 16 6C16 8.20914 14.2091 10 12 10C9.79086 10 8 8.20914 8 6C8 3.79086 9.79086 2 12 2ZM12 4C10.8954 4 10 4.89543 10 6C10 7.10457 10.8954 8 12 8C13.1046 8 14 7.10457 14 6C14 4.89543 13.1046 4 12 4Z"/></symbol>
+  <symbol id="i-n-programme" viewBox="0 0 24 24"><path d="M4 15V8.5C4 6.01472 6.01472 4 8.5 4C10.9853 4 13 6.01472 13 8.5V15.5C13 16.8807 14.1193 18 15.5 18C16.8807 18 18 16.8807 18 15.5V8.82929C16.8348 8.41746 16 7.30622 16 6C16 4.34315 17.3431 3 19 3C20.6569 3 22 4.34315 22 6C22 7.30622 21.1652 8.41746 20 8.82929V15.5C20 17.9853 17.9853 20 15.5 20C13.0147 20 11 17.9853 11 15.5V8.5C11 7.11929 9.88071 6 8.5 6C7.11929 6 6 7.11929 6 8.5V15H9L5 20L1 15H4ZM19 7C19.5523 7 20 6.55228 20 6C20 5.44772 19.5523 5 19 5C18.4477 5 18 5.44772 18 6C18 6.55228 18.4477 7 19 7Z"/></symbol>
+  <symbol id="i-n-teams" viewBox="0 0 24 24"><path d="M4.87759 3.00275H19.1319C19.4518 3.00275 19.7524 3.15583 19.9406 3.41457L23.7634 8.67097C23.9037 8.86385 23.8882 9.12895 23.7265 9.30419L12.3721 21.6047C12.1848 21.8076 11.8685 21.8203 11.6656 21.633C11.6591 21.627 7.86486 17.5174 0.282992 9.30419C0.121226 9.12895 0.10575 8.86385 0.246026 8.67097L4.06886 3.41457C4.25704 3.15583 4.55766 3.00275 4.87759 3.00275ZM5.38682 5.00275L2.58738 8.85198L12.0047 19.0541L21.4221 8.85198L18.6226 5.00275H5.38682Z"/></symbol>
+  <symbol id="i-n-impact" viewBox="0 0 24 24"><path d="M13.0049 16.9409V19.0027H18.0049V21.0027H6.00488V19.0027H11.0049V16.9409C7.05857 16.4488 4.00488 13.0824 4.00488 9.00275V3.00275H20.0049V9.00275C20.0049 13.0824 16.9512 16.4488 13.0049 16.9409ZM6.00488 5.00275V9.00275C6.00488 12.3165 8.69117 15.0027 12.0049 15.0027C15.3186 15.0027 18.0049 12.3165 18.0049 9.00275V5.00275H6.00488ZM1.00488 5.00275H3.00488V9.00275H1.00488V5.00275ZM21.0049 5.00275H23.0049V9.00275H21.0049V5.00275Z"/></symbol>
+  <symbol id="i-n-gallery" viewBox="0 0 24 24"><path d="M20 13C18.3221 13 16.7514 13.4592 15.4068 14.2587C16.5908 15.6438 17.5269 17.2471 18.1465 19H20V13ZM16.0037 19C14.0446 14.3021 9.4079 11 4 11V19H16.0037ZM4 9C7.82914 9 11.3232 10.4348 13.9738 12.7961C15.7047 11.6605 17.7752 11 20 11V3H21.0082C21.556 3 22 3.44495 22 3.9934V20.0066C22 20.5552 21.5447 21 21.0082 21H2.9918C2.44405 21 2 20.5551 2 20.0066V3.9934C2 3.44476 2.45531 3 2.9918 3H6V1H8V5H4V9ZM18 1V5H10V3H16V1H18ZM16.5 10C15.6716 10 15 9.32843 15 8.5C15 7.67157 15.6716 7 16.5 7C17.3284 7 18 7.67157 18 8.5C18 9.32843 17.3284 10 16.5 10Z"/></symbol>
+  <symbol id="i-n-updates" viewBox="0 0 24 24"><path d="M9 17C9 17 16 18 19 21H20C20.5523 21 21 20.5523 21 20V13.937C21.8626 13.715 22.5 12.9319 22.5 12C22.5 11.0681 21.8626 10.285 21 10.063V4C21 3.44772 20.5523 3 20 3H19C16 6 9 7 9 7H5C3.89543 7 3 7.89543 3 9V15C3 16.1046 3.89543 17 5 17H6L7 22H9V17ZM11 8.6612C11.6833 8.5146 12.5275 8.31193 13.4393 8.04373C15.1175 7.55014 17.25 6.77262 19 5.57458V18.4254C17.25 17.2274 15.1175 16.4499 13.4393 15.9563C12.5275 15.6881 11.6833 15.4854 11 15.3388V8.6612ZM5 9H9V15H5V9Z"/></symbol>
+</svg></div>
+
+<!-- INTRO GATE -->
+<div class="gate" id="gate" role="dialog" aria-label="Welcome to Young Leaders Tribe" data-lenis-prevent>
+  <div class="gate-top">
+    <img class="gate-logo" src="img/logo-full.jpg" alt="Young Leaders Tribe">
+    <p class="gate-over">Young Leaders Tribe &middot; Lagos &middot; Since 2025</p>
+    <h1 class="gate-title">Where young leaders <span class="hl">take the lead</span></h1>
+    <p class="gate-text">A community that turns young people into leaders who take initiative, then build other leaders like them.</p>
+    <div class="slider" id="slider">
+      <span class="slider-fill" id="sliderFill"></span>
+      <span class="slider-label" id="sliderLabel">Slide to enter</span>
+      <button class="slider-knob" id="knob" aria-label="Enter the site"><svg class="ico"><use href="#i-right"/></svg></button>
+    </div>
+  </div>
+
+  <figure class="gate-stage">
+    <img src="img/p0627.jpg" fetchpriority="high" decoding="async" width="1500" height="1000" alt="YLT graduates holding their certificates">
+    <div class="gs-shade"></div>
+    <div class="gs-stat"><b>21</b><span>days to become a leader who doesn&rsquo;t wait</span></div>
+    <div class="gs-side"><b>Leadership in Motion</b><span>Edition 3.0 is in session. Seven teams, one tribe.</span></div>
+    <div class="gs-notch" aria-label="Editions">
+      <span><svg class="ico"><use href="#i-gem"/></svg>1.0 Sustainable Future</span>
+      <span><svg class="ico"><use href="#i-gem"/></svg>2.0 Beyond the Noise</span>
+      <span><svg class="ico"><use href="#i-gem"/></svg>3.0 In Motion</span>
+    </div>
+  </figure>
+
+  <section class="gate-quotes" aria-label="Words we lead by">
+    <div class="gq-head">
+      <div><span class="gate-over">Words we lead by &middot; drag to read</span><h2>The words behind <span class="hl">the tribe</span></h2></div>
+      <div class="gq-nav"><button class="icon-btn" id="gqPrev" aria-label="Previous quote"><svg class="ico"><use href="#i-left"/></svg></button><button class="icon-btn" id="gqNext" aria-label="Next quote"><svg class="ico"><use href="#i-right"/></svg></button></div>
+    </div>
+    <div class="gq-viewport" id="gqViewport">
+      <div class="gq-track" id="gqTrack">
+        <figure class="gq-card"><blockquote>I want leaders who don&rsquo;t wait for instructions. They see what needs to be done, and they do it.</blockquote><figcaption><b>Emmanuel &ldquo;Fame&rdquo; Awolowo</b><span>Convener</span></figcaption></figure>
+        <figure class="gq-card lime"><blockquote>If I show up for every session, morning and evening, there&rsquo;s no excuse for anybody.</blockquote><figcaption><b>Emmanuel &ldquo;Fame&rdquo; Awolowo</b><span>Convener</span></figcaption></figure>
+        <figure class="gq-card"><blockquote>The value is what participants gain: the training, and everything they become after.</blockquote><figcaption><b>Emmanuel &ldquo;Fame&rdquo; Awolowo</b><span>Convener</span></figcaption></figure>
+        <figure class="gq-card dark"><blockquote>People don&rsquo;t buy what you do; they buy why you do it.</blockquote><figcaption><b>Simon Sinek</b><span>Start With Why &middot; read in 3.0</span></figcaption></figure>
+        <figure class="gq-card"><blockquote>In the midst of chaos, there is also opportunity.</blockquote><figcaption><b>Sun Tzu</b><span>The Art of War &middot; read in 3.0</span></figcaption></figure>
+        <figure class="gq-card lime"><blockquote>It&rsquo;s been a family, a community of great things. YLT is here to stay.</blockquote><figcaption><b>Emmanuel &ldquo;Fame&rdquo; Awolowo</b><span>Convener</span></figcaption></figure>
+      </div>
+    </div>
+    <p class="gate-foot">Slide the button above to enter &middot; Young Leaders Tribe</p>
+  </section>
+</div>
+
+<!-- NAV -->
+<div class="nav" id="nav">
+  <div class="nav-bar">
+    <a class="brand" href="#" aria-label="YLT home"><img src="img/logo-full.jpg" alt="">YLT</a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="#about" data-nav="about"><svg class="ico"><use href="#i-n-about"/></svg><span>About</span></a>
+      <a href="#programme" data-nav="programme"><svg class="ico"><use href="#i-n-programme"/></svg><span>Programme</span></a>
+      <a href="#teams" data-nav="teams"><svg class="ico"><use href="#i-n-teams"/></svg><span>Teams</span></a>
+      <a href="#impact" data-nav="impact"><svg class="ico"><use href="#i-n-impact"/></svg><span>Impact</span></a>
+      <a href="#gallery" data-nav="gallery"><svg class="ico"><use href="#i-n-gallery"/></svg><span>Gallery</span></a>
+      <a href="#updates" data-nav="updates"><svg class="ico"><use href="#i-n-updates"/></svg><span>Updates</span></a>
+    </nav>
+    <a class="btn btn-lime btn-sm magnetic nav-cta" href="#" data-scroll="#join">Join YLT <svg class="ico"><use href="#i-bolt"/></svg></a>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false"><i></i></button>
+  </div>
+</div>
+
+<div class="menu" id="menu" aria-hidden="true">
+  <nav aria-label="Mobile">
+    <a href="#">Home <svg class="ico"><use href="#i-arrow"/></svg></a>
+    <a href="#about">About <svg class="ico"><use href="#i-arrow"/></svg></a>
+    <a href="#programme">Programme <svg class="ico"><use href="#i-arrow"/></svg></a>
+    <a href="#teams">Teams <svg class="ico"><use href="#i-arrow"/></svg></a>
+    <a href="#impact">Impact <svg class="ico"><use href="#i-arrow"/></svg></a>
+    <a href="#gallery">Gallery <svg class="ico"><use href="#i-arrow"/></svg></a>
+    <a href="#updates">Updates <svg class="ico"><use href="#i-arrow"/></svg></a>
+  </nav>
+  <a class="btn btn-lime" href="#" data-scroll="#join">Join YLT <svg class="ico"><use href="#i-bolt"/></svg></a>
+</div>
+
+<main>
+<!-- ================= HOME ================= -->
+<div class="view" id="view-home">
+  <header class="hero" id="top">
+    <div class="hero-card">
+      <img class="hero-img" src="img/p0626.jpg" alt="Young Leaders Tribe graduates and team together">
+      <div class="hero-shade"></div>
+      <p class="hero-word" aria-hidden="true">YOUNG LEADERS</p>
+      <div class="hero-content">
+        <div class="hero-left">
+          <span class="badge"><span class="avatars"><img src="img/p0282.jpg" alt=""><img src="img/p0330.jpg" alt=""><img src="img/p0316.jpg" alt=""></span><span class="live"></span><span data-bind="edition-line">YLT 3.0 · In session</span></span>
+          <h1>Nurturing leaders for a <span class="hl">sustainable future</span></h1>
+          <p>Young Leaders Tribe turns young people into leaders who take initiative, then build other leaders like them.</p>
+          <div class="hero-cta">
+            <a class="btn btn-lime magnetic" href="#" data-scroll="#join">Join the tribe <svg class="ico"><use href="#i-bolt"/></svg></a>
+            <a class="btn btn-glass magnetic" href="#programme">How it works</a>
+          </div>
+        </div>
+        <div class="hero-right">
+          <div class="glass-row">
+            <div class="glass"><b>21</b><span>days of training each edition</span></div>
+            <div class="glass"><b>42</b><span>live sessions at 5:00 and 19:00</span></div>
+            <div class="glass only-m"><b>7</b><span>gemstone teams this edition</span></div>
+          </div>
+          <div class="hero-facts">
+            <div><b>3</b><span>Phases</span></div>
+            <div><b>7</b><span>Teams</span></div>
+            <div><b>2×</b><span>A year</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="strip">
+    <p>Three editions so far</p>
+    <div class="marquee" aria-label="Editions: 1.0 Building Leaders for a Sustainable Future, 2.0 Leading Beyond the Noise, 3.0 Leadership in Motion">
+      <div class="marquee-track" aria-hidden="true">
+        <span><i>1.0</i>Building Leaders for a Sustainable Future</span><span><i>2.0</i>Leading Beyond the Noise</span><span><i>3.0</i>Leadership in Motion</span><span><i>Since 2025</i>Born from the Millennium Fellowship</span>
+        <span><i>1.0</i>Building Leaders for a Sustainable Future</span><span><i>2.0</i>Leading Beyond the Noise</span><span><i>3.0</i>Leadership in Motion</span><span><i>Since 2025</i>Born from the Millennium Fellowship</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- THE STORY: told in chapters, in the order it happened -->
+  <section class="sec story">
+    <div class="wrap">
+      <div class="story-intro reveal">
+        <span class="eyebrow">The story so far</span>
+        <h2 data-split>It started with <span class="hl">one question.</span></h2>
+        <p class="lede">What if young leaders didn&rsquo;t wait to be told what to do? Here is how that question became a tribe.</p>
+      </div>
+
+      <article class="chapter reveal">
+        <div class="ch-media"><img src="img/p0283.jpg" alt="A speaker in front of the Young Leaders Tribe and Millennium Fellowship banner" loading="lazy" decoding="async"><span class="ch-tag">Lagos &middot; 2025</span></div>
+        <div class="ch-copy">
+          <span class="ch-num">Chapter 01</span>
+          <h3>The spark</h3>
+          <p>Emmanuel &ldquo;Fame&rdquo; Awolowo had carried the idea for years. Being selected as a Millennium Fellow in 2025 was the push. Fame had watched people who could lead, but only with instructions. The goal was leaders who see what needs doing, do it, and raise others who do the same.</p>
+          <a class="ch-link" href="#about">Meet the people behind it <svg class="ico"><use href="#i-arrow"/></svg></a>
+        </div>
+      </article>
+
+      <article class="chapter flip reveal">
+        <div class="ch-media"><img src="img/p0331.jpg" alt="Participants on a live virtual YLT session" loading="lazy" decoding="async"><span class="ch-tag">5:00 &middot; 19:00</span></div>
+        <div class="ch-copy">
+          <span class="ch-num">Chapter 02</span>
+          <h3>Twenty-one days</h3>
+          <p>Every edition opens with 21 days of live sessions, one at 5:00 and one at 19:00. In week one participants learn what leadership means. In week two they take the baton and lead sessions themselves. In week three they act, and on Saturdays they face the Pressure Room.</p>
+          <a class="ch-link" href="#programme">See the programme <svg class="ico"><use href="#i-arrow"/></svg></a>
+        </div>
+      </article>
+
+      <article class="chapter reveal">
+        <div class="ch-media gemset"><img src="img/gem-ruby.jpg" alt="Ruby" loading="lazy" decoding="async"><img src="img/gem-diamond.jpg" alt="Diamond" loading="lazy" decoding="async"><img src="img/gem-alexandrite.jpg" alt="Alexandrite" loading="lazy" decoding="async"><img src="img/gem-onyx.jpg" alt="Onyx" loading="lazy" decoding="async"><span class="ch-tag">Edition 3.0</span></div>
+        <div class="ch-copy">
+          <span class="ch-num">Chapter 03</span>
+          <h3>Seven gemstones</h3>
+          <p>Participants draw numbers, and each number becomes a team. In 3.0 the teams are gemstones: Diamond for clear communication, Ruby for courage, Onyx for composure under pressure. Each team learns to carry its stone.</p>
+          <a class="ch-link" href="#teams">Meet the seven teams <svg class="ico"><use href="#i-arrow"/></svg></a>
+        </div>
+      </article>
+
+      <article class="chapter flip reveal">
+        <div class="ch-media"><img src="img/p0578.jpg" alt="YLT 2.0 graduates holding their certificates" loading="lazy" decoding="async"><span class="ch-tag">Take the Lead &middot; 2.0</span></div>
+        <div class="ch-copy">
+          <span class="ch-num">Chapter 04</span>
+          <h3>What happened next</h3>
+          <p>Alumni have gained admission abroad with scholarships. One wrote and published a book. Some became landowners. YLT&rsquo;s community partner and several facilitators came through earlier editions. The tribe is building its own leaders.</p>
+          <a class="ch-link" href="#impact">See the impact <svg class="ico"><use href="#i-arrow"/></svg></a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="quote-band">
+    <div class="wrap">
+      <blockquote class="reveal">&ldquo;If I can show up for every session, <span class="hl">there&rsquo;s no excuse</span> for anybody.&rdquo;</blockquote>
+      <p class="reveal">Emmanuel &ldquo;Fame&rdquo; Awolowo, Convener</p>
+    </div>
+  </section>
+
+  <section class="sec" style="padding-top:0">
+    <div class="wrap">
+      <div class="head reveal">
+        <div><span class="eyebrow">Latest</span><h2 data-split>What’s <span class="hl">happening</span></h2></div>
+        <p>Announcements, events and stories from the YLT team.</p>
+      </div>
+      <div class="updates" id="updatesHome"></div>
+      <div class="actions">
+        <a class="btn btn-line magnetic" href="#updates">All updates <svg class="ico"><use href="#i-arrow"/></svg></a>
+        <button class="btn btn-ink btn-sm admin-only" data-admin="new"><svg class="ico"><use href="#i-plus"/></svg>Post an update</button>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ================= ABOUT ================= -->
+<div class="view" id="view-about" hidden>
+  <div class="wrap">
+    <header class="page-hero">
+      <span class="eyebrow">About YLT</span>
+      <h1 data-split>A tribe of leaders who <span class="hl">take initiative</span></h1>
+      <p class="lede">Young Leaders Tribe started in 2025. The idea came first; being selected as a Millennium Fellow is what set it in motion. Two editions run every year, in the break after each semester.</p>
+    </header>
+    <figure class="page-banner reveal"><img src="img/p0283.jpg" alt="A speaker in front of the Young Leaders Tribe banner"></figure>
+    <div class="stats reveal">
+      <div><b>2025</b><span>Founded under the Millennium Fellowship</span></div>
+      <div><b>3</b><span>Editions so far</span></div>
+      <div><b>42</b><span>Live sessions in every edition</span></div>
+      <div><b>2×</b><span>Editions a year</span></div>
+    </div>
+  </div>
+
+  <section class="sec">
+    <div class="wrap conv">
+      <figure class="conv-photo reveal"><img src="img/fame.jpg" alt="Emmanuel “Fame” Awolowo in a green agbada and fila" loading="lazy" decoding="async"></figure>
+      <div class="reveal">
+        <span class="eyebrow">From the convener</span>
+        <blockquote>“I join every morning and every evening session. If I can do that, <span class="hl">there’s no excuse</span> for anybody.”</blockquote>
+        <div class="who"><b>Emmanuel “Fame” Awolowo</b><span>Convener · Millennium Fellow</span></div>
+        <p class="conv-note">For Edition 3.0, much of the running moved from one person to a whole team of facilitators, designers, a video lead and a community manager. Leadership is spreading through the people who run YLT too.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" style="padding-top:0">
+    <div class="wrap">
+      <div class="head reveal">
+        <div><span class="eyebrow">The people behind it</span><h2 data-split>A team that <span class="hl">shows up</span></h2></div>
+        <p>Thank you to everyone who facilitates, designs, films, observes and gives feedback.</p>
+      </div>
+      <div class="people">
+        <div class="group reveal"><h3>Core team</h3>
+          <div class="person"><b>Emmanuel “Fame” Awolowo</b><span>Convener</span></div>
+          <div class="person"><b>Ruth</b><span>Community Manager</span></div>
+          <div class="person"><b>Joy</b><span>Core team</span></div>
+          <div class="person"><b>Kumi</b><span>Design</span></div>
+          <div class="person"><b>Samuel Inedu</b><span>Video</span></div>
+        </div>
+        <div class="group reveal"><h3>Facilitators · 3.0</h3>
+          <div class="person"><b>Alima</b><span>Facilitator</span></div>
+          <div class="person"><b>Noasin</b><span>Facilitator</span></div>
+          <div class="person"><b>Nifemi</b><span>Facilitator</span></div>
+          <div class="person"><b>Daniel</b><span>Facilitator</span></div>
+          <div class="person"><b>Amirat</b><span>Facilitator</span></div>
+        </div>
+        <div class="group reveal"><h3>Speakers &amp; storytellers</h3>
+          <div class="person"><b>Danny Amasoma</b><span>Keynote</span></div>
+          <div class="person"><b>Victor Akinfala</b><span>Keynote</span></div>
+          <div class="person"><b>Isabella Nadia</b><span>Personal story</span></div>
+          <div class="person"><b>Zainab</b><span>Personal story</span></div>
+          <div class="person"><b>Miriam Mudushola</b><span>Personal story</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ================= PROGRAMME ================= -->
+<div class="view" id="view-programme" hidden>
+  <div class="wrap">
+    <header class="page-hero">
+      <span class="eyebrow">The programme</span>
+      <h1 data-split>Everything a leader <span class="hl">needs</span> to grow</h1>
+      <p class="lede">Each edition runs in three phases: train, act, celebrate. Hover or tap a row to see it in the room.</p>
+    </header>
+    <div class="rows" id="rows">
+      <div class="row on" tabindex="0"><span class="row-ico"><svg class="ico"><use href="#i-sun"/></svg></span><div><span class="row-step">Phase 01</span><h3>21-day training</h3></div><ul><li>Live sessions at 5:00 and 19:00</li><li>Week 1 learn, week 2 lead, week 3 do</li><li>One book read together each week</li></ul><span class="row-thumb"><img src="img/p0331.jpg" alt="" loading="lazy" decoding="async"></span></div>
+      <div class="row" tabindex="0"><span class="row-ico"><svg class="ico"><use href="#i-bolt"/></svg></span><div><span class="row-step">Every Saturday</span><h3>Pressure Room</h3></div><ul><li>Real-world case studies</li><li>Teams present how they would solve them</li><li>New in Edition 3.0</li></ul><span class="row-thumb"><img src="img/p0551.jpg" alt="" loading="lazy" decoding="async"></span></div>
+      <div class="row" tabindex="0"><span class="row-ico"><svg class="ico"><use href="#i-mic"/></svg></span><div><span class="row-step">Week 2</span><h3>My Personal Story</h3></div><ul><li>Young leaders share their journeys</li><li>20 to 25 minutes each</li><li>Alumni and invited guests</li></ul><span class="row-thumb"><img src="img/p0560.jpg" alt="" loading="lazy" decoding="async"></span></div>
+      <div class="row" tabindex="0"><span class="row-ico"><svg class="ico"><use href="#i-flag"/></svg></span><div><span class="row-step">Phase 02</span><h3>Community project</h3></div><ul><li>Pick a real problem where you live</li><li>Build your own team outside YLT</li><li>Solve it and document it in a report</li></ul><span class="row-thumb"><img src="img/p0322.jpg" alt="" loading="lazy" decoding="async"></span></div>
+      <div class="row" tabindex="0"><span class="row-ico"><svg class="ico"><use href="#i-trophy"/></svg></span><div><span class="row-step">Phase 03</span><h3>Celebration</h3></div><ul><li>Keynote speakers who are doing the work</li><li>Young leaders from home and abroad</li><li>Certificates for everyone who finishes</li></ul><span class="row-thumb"><img src="img/p0588.jpg" alt="" loading="lazy" decoding="async"></span></div>
+    </div>
+  </div>
+
+  <section class="sec days">
+    <div class="wrap">
+      <div class="head reveal">
+        <div><span class="eyebrow">Phase 01 in detail</span><h2 data-split>21 days. <span class="hl">42</span> sessions.</h2></div>
+        <p>Every day has two live sessions. Each week builds on the last, from understanding leadership to practising it.</p>
+      </div>
+      <div class="weeks" id="weeks"></div>
+      <div class="legend">
+        <span><svg class="ico am"><use href="#i-sun"/></svg>5:00 morning session</span>
+        <span><svg class="ico pm"><use href="#i-moon"/></svg>19:00 evening session</span>
+        <span><svg class="ico pr"><use href="#i-bolt"/></svg>Saturdays: Pressure Room</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="wrap">
+      <div class="head reveal">
+        <div><span class="eyebrow">Editions</span><h2 data-split>Each edition <span class="hl">raises the bar</span></h2></div>
+        <p>Every edition adds something new to the programme.</p>
+      </div>
+      <div class="eds">
+        <article class="ed reveal"><span class="ed-ver">1.0</span><b>Building Leaders for a Sustainable Future</b><p>The first cohort. Teams were the Seven Natural Wonders.</p></article>
+        <article class="ed reveal"><span class="ed-ver">2.0</span><b>Leading Beyond the Noise</b><p>Introduced My Personal Story. Teams were the Celestial Navigators.</p></article>
+        <article class="ed now reveal"><span class="ed-ver">3.0</span><b>Leadership in Motion</b><p>Introduced the Saturday Pressure Room. Teams are gemstones.</p></article>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ================= TEAMS ================= -->
+<div class="view" id="view-teams" hidden>
+  <div class="wrap">
+    <header class="page-hero">
+      <span class="eyebrow">Team identities &middot; 3.0</span>
+      <h1 data-split>Seven teams. <span class="hl">Seven gemstones.</span></h1>
+      <p class="lede">Teams are drawn at random by number. Each one carries the qualities of its stone. Pick a card to meet the team.</p>
+    </header>
+  </div>
+  <div class="deck" id="deck" data-lenis-prevent-horizontal></div>
+  <div class="wrap">
+    <div class="past">
+      <span>Earlier identities:</span>
+      <span class="pill"><b>1.0</b> The Seven Natural Wonders</span>
+      <span class="pill"><b>2.0</b> Celestial Navigators</span>
+    </div>
+    <div style="height:clamp(72px,10vw,120px)"></div>
+  </div>
+</div>
+
+<!-- ================= ONE TEAM ================= -->
+<div class="view" id="view-team" hidden>
+  <div class="wrap">
+    <div class="team-top">
+      <a class="back" href="#teams"><svg class="ico"><use href="#i-left"/></svg>All teams</a>
+      <nav class="gem-icons" id="gemIcons" aria-label="Teams"></nav>
+    </div>
+    <article class="team-page" id="teamPage"></article>
+  </div>
+</div>
+
+<!-- ================= IMPACT ================= -->
+<div class="view" id="view-impact" hidden>
+  <div class="wrap">
+    <header class="page-hero">
+      <span class="eyebrow">Where alumni go</span>
+      <h1 data-split>The results are <span class="hl">why we keep going</span></h1>
+      <p class="lede">Stories from the first two editions, shared by the people who lived them.</p>
+    </header>
+    <div class="impact">
+      <article class="imp big feature reveal"><span class="ic"><svg class="ico"><use href="#i-cap"/></svg></span><div><span class="tag">Edition 1.0</span><h3>Admissions and scholarships abroad</h3></div><p>Alumni have gained admission to institutions abroad, some with scholarships, with recommendation letters from the YLT team.</p></article>
+      <article class="imp big reveal"><span class="ic"><svg class="ico"><use href="#i-book"/></svg></span><div><span class="tag">Edition 1.0</span><h3>A published author</h3></div><p>Nifemi Akindele, from the first cohort, wrote and published a book.</p></article>
+      <article class="imp reveal"><span class="ic"><svg class="ico"><use href="#i-home"/></svg></span><div><span class="tag">Edition 2.0</span><h3>New landowners</h3></div><p>After a session with Mr. Femi of First Vision Homes, participants became landowners. Some now work in real estate.</p></article>
+      <article class="imp reveal"><span class="ic"><svg class="ico"><use href="#i-users"/></svg></span><div><span class="tag">Community</span><h3>Participant to partner</h3></div><p>YLT’s current community partner came through the first edition.</p></article>
+      <article class="imp reveal"><span class="ic"><svg class="ico"><use href="#i-mic"/></svg></span><div><span class="tag">Leaders building leaders</span><h3>Participant to facilitator</h3></div><p>Alumni of earlier editions now lead sessions for new cohorts.</p></article>
+    </div>
+  </div>
+  <section class="sec">
+    <div class="wrap">
+      <div class="head reveal">
+        <div><span class="eyebrow">Moments</span><h2 data-split>Faces of <span class="hl">the tribe</span></h2></div>
+        <p>From Take the Lead 2.0: the speakers, the stories and the certificates.</p>
+      </div>
+      <div class="bento" id="bento"></div>
+      <div class="center"><a class="btn btn-line magnetic" href="#gallery">Open the full gallery <svg class="ico"><use href="#i-grid"/></svg></a></div>
+    </div>
+  </section>
+</div>
+
+<!-- ================= GALLERY ================= -->
+<div class="view" id="view-gallery" hidden>
+  <div class="wrap">
+    <header class="page-hero">
+      <span class="eyebrow">Gallery</span>
+      <h1 data-split>The <span class="hl">gallery</span></h1>
+      <div class="filters" id="galFilters" role="group" aria-label="Filter photos">
+        <button class="fchip" aria-pressed="true" data-f="all">All</button>
+        <button class="fchip" aria-pressed="false" data-f="voices">Voices</button>
+        <button class="fchip" aria-pressed="false" data-f="room">In the room</button>
+        <button class="fchip" aria-pressed="false" data-f="grad">Graduation</button>
+      </div>
+    </header>
+    <div class="masonry" id="masonry"></div>
+  </div>
+</div>
+
+<!-- ================= UPDATES ================= -->
+<div class="view" id="view-updates" hidden>
+  <div class="wrap">
+    <header class="page-hero">
+      <span class="eyebrow">Updates</span>
+      <h1 data-split>Tribe <span class="hl">updates</span></h1>
+      <div style="display:flex;gap:8px;flex-wrap:wrap">
+        <button class="btn btn-ink btn-sm admin-only" data-admin="new"><svg class="ico"><use href="#i-plus"/></svg>Post an update</button>
+        <button class="btn btn-line btn-sm admin-only" data-admin="settings"><svg class="ico"><use href="#i-gear"/></svg>Site settings</button>
+      </div>
+    </header>
+    <div class="list" id="updatesPage"></div>
+  </div>
+</div>
+
+<!-- ================= ARTICLE ================= -->
+<div class="view" id="view-article" hidden>
+  <div class="wrap">
+    <div class="page-hero article" style="padding-bottom:0"><a class="back" href="#updates"><svg class="ico"><use href="#i-left"/></svg>All updates</a></div>
+    <article class="article" id="article"></article>
+  </div>
+</div>
+
+<!-- shared on every page -->
+<section class="join" id="join">
+  <div class="wrap join-inner">
+    <div><span class="eyebrow" style="color:rgba(255,255,255,.85)">Join YLT</span><h2 style="margin-top:14px">Don’t wait to be told. <span class="hl">Join the next edition.</span></h2></div>
+    <div class="join-side">
+      <span class="status"><span class="live"></span><span data-bind="join-status">Edition 3.0 · In session</span></span>
+      <div class="count" id="count" hidden>
+        <div><strong data-c="d">00</strong><span>Days</span></div>
+        <div><strong data-c="h">00</strong><span>Hours</span></div>
+        <div><strong data-c="m">00</strong><span>Mins</span></div>
+        <div><strong data-c="s">00</strong><span>Secs</span></div>
+      </div>
+      <p data-bind="join-copy">Editions run twice a year, in the break after each semester. Applications open before each one, so follow the updates to catch the next window.</p>
+      <div id="applyWrap"></div>
+    </div>
+  </div>
+</section>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="foot-brand"><img src="img/logo-full.jpg" alt="Young Leaders Tribe"><p>A community of young leaders, started in 2025 under the wings of the Millennium Fellowship.</p></div>
+      <div class="foot-links">
+        <div><span class="lab">Explore</span><a href="#about">About</a><a href="#programme">Programme</a><a href="#teams">Teams</a><a href="#impact">Impact</a></div>
+        <div><span class="lab">More</span><a href="#gallery">Gallery</a><a href="#updates">Updates</a><a href="#" data-scroll="#join">Join</a></div>
+      </div>
+    </div>
+    <div class="foot-bottom"><span>© <span id="yr">2026</span> Young Leaders Tribe</span><span>Design by Kumi · Video by Samuel Inedu</span></div>
+  </div>
+</footer>
+</main>
+
+<div class="veil" id="veil" aria-hidden="true"></div>
+
+<div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="Photo viewer">
+  <div class="lb-top"><span id="lbCount">1 / 1</span><button class="icon-btn" id="lbClose" aria-label="Close"><svg class="ico"><use href="#i-close"/></svg></button></div>
+  <div class="lb-stage"><img id="lbImg" alt=""></div>
+  <div class="lb-ctrl"><button class="icon-btn" id="lbPrev" aria-label="Previous photo"><svg class="ico"><use href="#i-left"/></svg></button><button class="icon-btn" id="lbNext" aria-label="Next photo"><svg class="ico"><use href="#i-right"/></svg></button></div>
+</div>
+
+<div class="admin-bar" id="adminBar" hidden>
+  <span class="dot"></span><span>Admin</span>
+  <button data-admin="new"><svg class="ico"><use href="#i-plus"/></svg>Post update</button>
+  <button class="alt" data-admin="settings" aria-label="Site settings"><svg class="ico"><use href="#i-gear"/></svg></button>
+</div>
+
+<div class="sheet" id="sheet" hidden role="dialog" aria-modal="true" aria-labelledby="sheetTitle">
+  <form class="sheet-card" id="sheetForm" novalidate data-lenis-prevent>
+    <div class="sheet-top"><h2 id="sheetTitle">Post an update</h2><button type="button" class="icon-btn" data-close aria-label="Close"><svg class="ico"><use href="#i-close"/></svg></button></div>
+    <div class="tabs" role="tablist">
+      <button type="button" role="tab" aria-selected="true" data-tab="post">Update</button>
+      <button type="button" role="tab" aria-selected="false" data-tab="settings">Site settings</button>
+    </div>
+    <div data-panel="post" style="display:grid;gap:14px">
+      <div class="field"><label for="fTitle">Headline</label><input id="fTitle" maxlength="120" placeholder="Applications for YLT 4.0 are open"></div>
+      <div class="two">
+        <div class="field"><label for="fTag">Category</label><select id="fTag"><option>Announcement</option><option>Edition</option><option>Event</option><option>Spotlight</option><option>Gallery</option></select></div>
+        <div class="field"><label for="fDate">Date</label><input id="fDate" type="date"></div>
+      </div>
+      <div class="field"><label for="fBody">Story</label><textarea id="fBody" maxlength="4000" placeholder="What happened, what’s next, and who it’s for. Leave a blank line between paragraphs."></textarea></div>
+      <div class="field"><label>Cover photo</label><div class="picks" id="pickGrid"></div>
+        <div class="upload" id="uploadRow" hidden><label class="mini"><svg class="ico"><use href="#i-plus"/></svg>Upload a new photo<input id="fUpload" type="file" accept="image/*" class="sr"></label><span id="uploadState"></span></div>
+      </div>
+      <label class="check"><input id="fPin" type="checkbox">Pin to the top</label>
+    </div>
+    <div data-panel="settings" hidden style="display:grid;gap:14px">
+      <div class="two">
+        <div class="field"><label for="sEdition">Current edition</label><input id="sEdition" maxlength="10" placeholder="3.0"></div>
+        <div class="field"><label for="sTheme">Edition theme</label><input id="sTheme" maxlength="60" placeholder="Leadership in Motion"></div>
+      </div>
+      <div class="field"><label for="sStatus">Status</label><select id="sStatus"><option>In session</option><option>Applications open</option><option>Coming soon</option><option>Completed</option></select></div>
+      <div class="field"><label for="sNext">Next edition starts</label><input id="sNext" type="datetime-local"><span class="hint">Shows a countdown in the Join section. Leave it empty to hide the countdown.</span></div>
+      <div class="field"><label for="sApply">Application link</label><input id="sApply" type="url" placeholder="https://forms.gle/…"><span class="hint">Must start with https://. Appears as the Apply button while the status is “Applications open”.</span></div>
+    </div>
+    <p class="err" id="sheetErr" hidden></p>
+    <p class="note">Publishing saves a new version of the site. Everyone with the link sees it straight away.</p>
+    <div class="sheet-actions">
+      <button type="button" class="btn btn-line btn-sm" data-close>Cancel</button>
+      <button type="submit" class="btn btn-ink btn-sm" id="sheetSubmit">Publish <svg class="ico"><use href="#i-arrow"/></svg></button>
+    </div>
+  </form>
+</div>
+
+<div class="sheet" id="confirm" hidden role="dialog" aria-modal="true" aria-labelledby="confirmTitle">
+  <div class="sheet-card">
+    <div class="sheet-top"><h2 id="confirmTitle">Delete this update?</h2></div>
+    <p id="confirmText">It will be removed from the site for everyone.</p>
+    <div class="sheet-actions">
+      <button type="button" class="btn btn-line btn-sm" id="confirmNo">Keep it</button>
+      <button type="button" class="btn btn-ink btn-sm" id="confirmYes"><svg class="ico"><use href="#i-trash"/></svg>Delete</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
