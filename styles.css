@@ -421,7 +421,7 @@ body.menu-open .menu { opacity: 1; visibility: visible; transition: opacity .4s 
 .foot { padding-block: 64px calc(env(safe-area-inset-bottom, 0px) + 28px); }
 .foot-top { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 32px; padding-bottom: 40px; border-bottom: 1px solid var(--line); }
 .foot-brand { display: grid; gap: 14px; align-content: start; }
-.foot-brand img { width: 150px; }
+.foot-brand img { width: 150px; height: auto; object-fit: contain; }
 .foot-brand p { color: var(--mute); max-width: 40ch; font-size: .95rem; }
 .foot-links { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
 .foot-links div { display: grid; gap: 8px; align-content: start; }
