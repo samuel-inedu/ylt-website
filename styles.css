@@ -104,7 +104,7 @@ h1 .hl, h2 .hl, h3 .hl, blockquote .hl { font-family: var(--f-display); font-wei
   display: grid; justify-items: center; text-align: center; gap: 18px;
   padding: calc(env(safe-area-inset-top, 0px) + clamp(28px, 5vw, 56px)) var(--gut-r) clamp(32px, 4vw, 48px) var(--gut);
 }
-.gate-logo { width: clamp(120px, 12vw, 150px); height: auto; mix-blend-mode: multiply; filter: brightness(1.06) contrast(1.08); }
+.gate-logo { width: clamp(130px, 13vw, 168px); height: auto; }
 .gate-over { font-family: var(--f-display); font-size: .72rem; letter-spacing: .18em; text-transform: uppercase; color: var(--ink-2); }
 .gate-title { font-size: clamp(2rem, 5.2vw, 4.4rem); max-width: 15ch; color: var(--ink); }
 .gate-text { max-width: 46ch; color: var(--mute); font-size: 1.02rem; }
@@ -181,7 +181,7 @@ h1 .hl, h2 .hl, h3 .hl, blockquote .hl { font-family: var(--f-display); font-wei
   backdrop-filter: blur(14px) saturate(1.4); -webkit-backdrop-filter: blur(14px) saturate(1.4); box-shadow: var(--shadow);
 }
 .brand { display: flex; align-items: center; gap: 8px; padding: 0 12px 0 6px; font-family: var(--f-display); font-weight: 500; font-size: .95rem; }
-.brand img { width: 34px; height: 34px; object-fit: cover; object-position: 50% 32%; border-radius: 50%; }
+.brand img { width: 34px; height: 34px; object-fit: contain; }
 .nav-links { display: flex; }
 .nav-links a { padding: 10px 14px; border-radius: 999px; font-size: .9rem; font-weight: 500; color: var(--ink-2); transition: background .25s, color .25s; }
 .nav-links a:hover { background: var(--soft); color: var(--ink); }
